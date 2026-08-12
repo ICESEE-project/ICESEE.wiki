@@ -19,6 +19,9 @@ New to ICESEE? Start here:
 1. **[Installation Guide](1.-Installation)** - Set up ICESEE on your system
 2. **[Usage Guide](2.-Usage)** - Learn how to run ICESEE applications and use different EnKF variants
 3. **[Configuration Flags](https://github.com/ICESEE-project/ICESEE/blob/main/config/README.md)** - Reference for all command-line and YAML configuration options
+4. **[Short Tutorials](8.-Short-Tutorials)** - Small serial, MPI, Icepack, ISSM, and experiment-design walkthroughs
+
+ICESEE loads command-line options and all YAML sections into one flat runtime dictionary named `icesee_kwargs`. The same context is passed through model initialization, forecast, analysis, and I/O routines, avoiding competing `params`, `model_kwargs`, or generic `kwargs` dictionaries.
 
 ---
 
@@ -27,6 +30,7 @@ New to ICESEE? Start here:
 ### Getting Started
 - **[1. Installation](1.-Installation)** - Complete installation instructions for ICESEE and its dependencies
 - **[2. Usage](2.-Usage)** - Running ICESEE applications, supported models, and data assimilation methods
+- **[8. Short Tutorials](8.-Short-Tutorials)** - Reproducible first runs, output inspection, controls, and diagnostics
 
 ### Building and Packaging
 - **[4. Build ICESEE as a Package](4.-Build-ICESEE-as-a-package)** - Instructions for building and distributing ICESEE to PyPI
@@ -55,6 +59,7 @@ New to ICESEE? Start here:
 ## 🎯 Key Features
 
 - **Modular Python Interface**: Easy integration with various ice sheet models
+- **Unified Runtime Context**: One flat `icesee_kwargs` dictionary shared by configuration, model, analysis, and I/O layers
 - **Multiple EnKF Variants**: EnKF, DEnKF, EnTKF, EnRSKF with inflation and localization support
 - **MPI Parallelization**: Fully parallel and partially parallel modes for scalable computation
 - **Supported Models**: Icepack, ISSM, Lorenz-96, and Flowline models
@@ -84,6 +89,7 @@ New to ICESEE? Start here:
 ### Installation and Setup
 1. [Installation](1.-Installation)
 2. [Usage](2.-Usage)
+8. [Short Tutorials](8.-Short-Tutorials)
 4. [Build ICESEE as a Package](4.-Build-ICESEE-as-a-package)
 
 ### Development and Integration
@@ -97,4 +103,4 @@ New to ICESEE? Start here:
 
 ---
 
-**Last Updated**: January 2025
+**Last Updated**: August 2026
