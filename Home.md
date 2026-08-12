@@ -2,7 +2,7 @@
 
 **Ice Sheet statE and parameter Estimator (ICESEE)** is a state-of-the-art data assimilation software package designed for ice sheet models. This advanced software facilitates the creation of an adaptive intelligent wrapper with robust protocols and APIs to seamlessly couple and integrate with various ice sheet models. The primary objective is to simplify the interaction between different models, enabling the adoption of complex data assimilation techniques across multiple frameworks.
 
-This design will be extended to integrate with cloud computing services such as **AWS**, ensuring scalability and efficiency for larger simulations. Eventually, the software will be incorporated into the **GHUB online ice sheet platform**, significantly enhancing its capabilities by including the new features currently under development.
+ICESEE is available through [CryoStack](https://cryostack.eas.gatech.edu/index.html), Georgia Tech's integrated platform for cryosphere modeling, data assimilation, scientific visualization, and HPC-enabled research. CryoStack provides browser-based access to ICESEE state-estimation, parameter-inference, and ensemble data-assimilation workflows, with execution paths spanning local, remote, HPC, and cloud resources.
 
 ---
 
@@ -70,6 +70,7 @@ ICESEE loads command-line options and all YAML sections into one flat runtime di
 
 ## 🔗 External Resources
 
+- **[ICESEE on CryoStack](https://cryostack.eas.gatech.edu/index.html)** - Browser-based scientific workflows and computing-platform access
 - **[GitHub Repository](https://github.com/ICESEE-project/ICESEE)** - Source code and issue tracking
 - **[Main README](https://github.com/ICESEE-project/ICESEE/blob/main/README.md)** - Project overview and quick links
 - **[Configuration Documentation](https://github.com/ICESEE-project/ICESEE/blob/main/config/README.md)** - Complete flag reference
