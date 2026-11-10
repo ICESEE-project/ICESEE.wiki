@@ -1,6 +1,9 @@
 ## ICESEE
 
 - [Home](Home)
+- [Production handover](12.-Production-handover)
+- [HPC deployment paths](13.-HPC-deployment-paths)
+- [Architecture and configuration](14.-Architecture-and-configuration)
 - [Installation](1.-Installation)
 - [Usage](2.-Usage)
 - [Source updates and submodules](9.-Source-updates-and-submodules)
